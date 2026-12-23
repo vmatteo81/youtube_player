@@ -45,6 +45,21 @@ python youtube_player.py
 
 Dipendenza principale: `pywebview` (renderer `edgechromium`).
 
+## Linux
+
+Su Linux l'app usa Google Chrome con un profilo dedicato
+(`~/.youtube_player/chrome_profile`), perché Google blocca il login dai browser
+incorporati. Non servono pacchetti Python:
+
+```bash
+python3 youtube_player_linux.py
+```
+
+Per nascondere la barra di YouTube, una sola volta: nella finestra aperta con
+`python3 youtube_player_linux.py --app=chrome://extensions` attiva la modalità
+sviluppatore e carica la cartella `chrome_extension` ("Carica estensione non
+pacchettizzata").
+
 ## Build dell'eseguibile
 
 Vedi [docs/BUILD.md](docs/BUILD.md).
