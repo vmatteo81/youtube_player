@@ -55,10 +55,14 @@ incorporati. Non servono pacchetti Python:
 python3 youtube_player_linux.py
 ```
 
-Per nascondere la barra di YouTube, una sola volta: nella finestra aperta con
+L'estensione inclusa nasconde la barra di YouTube e fa sì che lo schermo intero
+del player (pulsante, tasto `f`, doppio click) riempia solo la finestra, senza
+occupare tutto il monitor; si esce con `Esc`. Per il vero schermo intero usa
+`F11`. Si installa una sola volta: nella finestra aperta con
 `python3 youtube_player_linux.py --app=chrome://extensions` attiva la modalità
 sviluppatore e carica la cartella `chrome_extension` ("Carica estensione non
-pacchettizzata").
+pacchettizzata"). Dopo un aggiornamento dei file, premi il pulsante di ricarica
+dell'estensione nella stessa pagina e riavvia l'app.
 
 ## Build dell'eseguibile
 

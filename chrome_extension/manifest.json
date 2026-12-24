@@ -1,9 +1,15 @@
 {
   "manifest_version": 3,
-  "name": "YouTube Player - barra nascosta",
-  "version": "1.0",
-  "description": "Nasconde la barra di YouTube; riappare col mouse in alto.",
+  "name": "YouTube Player",
+  "version": "1.1",
+  "description": "Nasconde la barra di YouTube e tiene lo schermo intero dentro la finestra.",
   "content_scripts": [
-    { "matches": ["https://www.youtube.com/*"], "js": ["hide_bar.js"] }
+    { "matches": ["https://www.youtube.com/*"], "js": ["hide_bar.js"] },
+    {
+      "matches": ["https://www.youtube.com/*"],
+      "js": ["window_fullscreen.js"],
+      "run_at": "document_start",
+      "world": "MAIN"
+    }
   ]
 }
