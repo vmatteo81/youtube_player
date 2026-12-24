@@ -58,11 +58,20 @@ python3 youtube_player_linux.py
 L'estensione inclusa nasconde la barra di YouTube e fa sì che lo schermo intero
 del player (pulsante, tasto `f`, doppio click) riempia solo la finestra, senza
 occupare tutto il monitor; si esce con `Esc`. Per il vero schermo intero usa
-`F11`. Si installa una sola volta: nella finestra aperta con
-`python3 youtube_player_linux.py --app=chrome://extensions` attiva la modalità
-sviluppatore e carica la cartella `chrome_extension` ("Carica estensione non
-pacchettizzata"). Dopo un aggiornamento dei file, premi il pulsante di ricarica
-dell'estensione nella stessa pagina e riavvia l'app.
+`F11`.
+
+Si installa una sola volta. Apri una finestra normale di Chrome sul profilo
+dell'app:
+
+```bash
+google-chrome --user-data-dir="$HOME/.youtube_player/chrome_profile" --new-window
+```
+
+Scrivi `chrome://extensions` nella barra degli indirizzi (Chrome non permette di
+aprirla da riga di comando), attiva la modalità sviluppatore e carica la cartella
+`chrome_extension` ("Carica estensione non pacchettizzata"). Dopo un
+aggiornamento dei file, premi il pulsante di ricarica dell'estensione nella
+stessa pagina e riavvia l'app.
 
 ## Build dell'eseguibile
 
