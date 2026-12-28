@@ -1,26 +1,48 @@
 # YouTube Player
 
-App Windows che apre YouTube in una finestra dedicata, con login persistente e interfaccia minimal.
+App per Windows e Linux che apre YouTube in una finestra dedicata, con login persistente e interfaccia minimal.
 
 ![YouTube Player](docs/screenshot.png)
 
 ## Caratteristiche
 
-- Finestra nativa basata su **Edge WebView2**
+- Finestra dedicata: **Edge WebView2** su Windows, **Google Chrome** su Linux
 - **Login e cookie persistenti** (non serve riloggarsi ogni giorno)
 - Barra YouTube nascosta: riappare passando il mouse in alto
-- Titolo finestra che si nasconde quando non serve
-- Eseguibile standalone (non richiede Python)
+- Titolo finestra che si nasconde quando non serve (Windows)
+- Su Windows si può compilare un eseguibile standalone, che poi non richiede Python
 
 ## Requisiti
 
+**Windows**
+
 - Windows 10 o superiore
+- Python 3.10+ consigliato (per compilare l'eseguibile o avviare l'app dal sorgente)
 - [Microsoft Edge WebView2 Runtime](https://developer.microsoft.com/microsoft-edge/webview2/) (di solito già presente su Windows 11)
-- Connessione Internet
 
-## Uso rapido (eseguibile)
+**Linux**
 
-1. Apri `dist\YouTubePlayer.exe`
+- Google Chrome
+- Python 3
+
+Serve inoltre una connessione Internet.
+
+## Scaricare il progetto
+
+```bash
+git clone https://github.com/vmatteo81/youtube_player.git
+cd youtube_player
+```
+
+In alternativa, su GitHub: **Code → Download ZIP**, poi estrai l'archivio.
+
+Prosegui con [Windows](#windows) o [Linux](#linux).
+
+## Windows
+
+L'eseguibile non è incluso nel repository: va compilato una volta sola.
+
+1. Segui [Build dell'eseguibile](#build-delleseguibile), poi apri `dist\YouTubePlayer.exe`
 2. Alla prima esecuzione accetta i cookie e fai login su YouTube
 3. Chiudi e riapri: la sessione resta salvata
 
@@ -36,7 +58,9 @@ Log di sessione (utile in caso di problemi):
 %USERPROFILE%\.youtube_player\session.log
 ```
 
-## Sviluppo (Python)
+### Avvio dal sorgente (Python)
+
+In alternativa, senza compilare:
 
 ```bash
 pip install -r requirements.txt
@@ -74,6 +98,8 @@ aggiornamento dei file, premi il pulsante di ricarica dell'estensione nella
 stessa pagina e riavvia l'app.
 
 ## Build dell'eseguibile
+
+Solo per Windows.
 
 Vedi [docs/BUILD.md](docs/BUILD.md).
 
