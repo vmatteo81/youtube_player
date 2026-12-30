@@ -79,6 +79,13 @@ incorporati. Non servono pacchetti Python:
 python3 youtube_player_linux.py
 ```
 
+Al primo avvio vengono aggiunte l'icona e la voce **YouTube Player** nel menu.
+Se sposti la cartella, riavvia una volta lo script a mano per aggiornare la voce.
+Per rimuoverle, elimina questi due file da `$XDG_DATA_HOME` (di norma `~/.local/share`):
+
+- `icons/hicolor/128x128/apps/youtube-player.png`
+- `applications/chrome-www.youtube.com__-Default.desktop`
+
 L'estensione inclusa nasconde la barra di YouTube e fa sì che lo schermo intero
 del player (pulsante, tasto `f`, doppio click) riempia solo la finestra, senza
 occupare tutto il monitor; si esce con `Esc`. Per il vero schermo intero usa
